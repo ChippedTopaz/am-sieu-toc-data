@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T02:48:01.578Z",
+  "updatedAt": "2026-11-29T03:14:29.552Z",
   "formalities": {
     "1.000656": {
       "name": "Thủ tục đăng ký khai tử",
@@ -63,6 +63,19 @@
         "1.000828.01": {
           "id": "019dbd3a-91f5-7365-b26c-b2007af7a612",
           "name": "1.000828.01",
+          "enabled": true
+        }
+      }
+    },
+    "1.001612": {
+      "name": "Đăng ký thành lập hộ kinh doanh",
+      "formalityId": "019d2bfb-d76d-737f-81b9-69258b07240b",
+      "categoryId": "019d2bbb-69ee-7079-a6b3-c1c23b06076e",
+      "enabled": true,
+      "cases": {
+        "1.001612.01": {
+          "id": "019d2d41-c455-77e6-b794-851978dd6f26",
+          "name": "Đăng ký thành lập hộ kinh doanh",
           "enabled": true
         }
       }
