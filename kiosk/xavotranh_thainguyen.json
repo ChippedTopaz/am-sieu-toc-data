@@ -2,7 +2,7 @@
   "kioskProvince": "Thái Nguyên",
   "kioskLevel": "tinh_xa",
   "kioskDefaultAgency": "UBND xã Vô Tranh",
-  "kioskName": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG VÔ TRANH - TỈNH THÁI NGUYÊN",
+  "kioskName": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ VÔ TRANH - TỈNH THÁI NGUYÊN",
   "kioskAddress": "",
   "kioskPhone": "0986 452 215",
   "kioskTime": "Sáng: 07h30 - 12h00 | Chiều: 13h30 - 17h00",
@@ -256,5 +256,5 @@
     "Xúc tiến thương mại",
     "Y dược cổ truyền"
   ],
-  "lastSync": "16:27:00 4/12/2026"
+  "lastSync": "16:28:32 4/12/2026"
 }
