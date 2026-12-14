@@ -1,6 +1,6 @@
 {
   "kioskProvince": "Đà Nẵng",
-  "kioskLevel": "tinh_xa",
+  "kioskLevel": "xa",
   "kioskDefaultAgency": "UBND phường Liên Chiểu",
   "kioskName": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG LIÊN CHIỂU",
   "kioskAddress": "Số 68 Lạc Long Quân, phường Liên Chiểu",
@@ -253,5 +253,5 @@
     "Xúc tiến thương mại",
     "Y dược cổ truyền"
   ],
-  "lastSync": "14:11:52 8/12/2026"
+  "lastSync": "11:46:57 14/12/2026"
 }
