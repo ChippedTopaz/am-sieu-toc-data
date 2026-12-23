@@ -5,7 +5,7 @@
   "kioskName": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ TÂN LỢI - THÀNH PHỐ ĐỒNG NAI",
   "kioskAddress": "Ấp Trảng Tranh, xã Tân Lợi, thành phố Đồng Nai",
   "kioskPhone": "0819703636",
-  "kioskTime": "Sáng: 07h30 - 11h30 | Chiều: 13h00 - 17h00",
+  "kioskTime": "Sáng: 07h00 - 11h30 | Chiều: 13h00 - 16h30",
   "fields": [
     "An toàn đập, hồ chứa thuỷ điện",
     "Bảo đảm trật tự, an toàn giao thông đường bộ",
@@ -124,5 +124,5 @@
     "Viễn thông và internet",
     "Xuất bản, in và phát hành"
   ],
-  "lastSync": "09:36:13 28/11/2026"
+  "lastSync": "08:50:07 23/12/2026"
 }
