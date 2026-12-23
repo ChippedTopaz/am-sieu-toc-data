@@ -7,6 +7,18 @@
   "kioskPhone": "0819703636",
   "kioskTime": "Sáng: 07h00 - 11h30 | Chiều: 13h00 - 16h30",
   "fields": [
+    "An toàn thực phẩm",
+    "Thủ tục hành chính liên thông",
+    "Bảo trợ xã hội",
+    "Chứng thực",
+    "Đất đai",
+    "Giáo dục và đào tạo thuộc hệ thống giáo dục quốc dân",
+    "Hoạt động xây dựng",
+    "Hộ tịch",
+    "Người có công",
+    "Thành lập và hoạt động doanh nghiệp (hộ kinh doanh)",
+    "Tín ngưỡng, tôn giáo",
+    "Văn hóa",
     "An toàn đập, hồ chứa thuỷ điện",
     "Bảo đảm trật tự, an toàn giao thông đường bộ",
     "Bảo hiểm",
@@ -15,6 +27,7 @@
     "Bảo vệ quyền lợi người tiêu dùng",
     "Biển và hải đảo",
     "Biển và thủy sản",
+    "Bộ khoa học và công nghệ (cũ)",
     "Bồi thường nhà nước",
     "Cấp sổ bhxh, thẻ bhyt",
     "Cấp, quản lý căn cước",
@@ -124,5 +137,5 @@
     "Viễn thông và internet",
     "Xuất bản, in và phát hành"
   ],
-  "lastSync": "08:50:07 23/12/2026"
+  "lastSync": "08:51:30 23/12/2026"
 }
