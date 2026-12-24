@@ -5,7 +5,7 @@
   "kioskName": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ AN VIỄN - THÀNH PHỐ ĐỒNG NAI",
   "kioskAddress": "Ấp An Phú, xã An Viễn, thành phố Đồng Nai",
   "kioskPhone": "02513538863",
-  "kioskTime": "Sáng: 07h00 - 11h30 | Chiều: 13h30 - 17h00",
+  "kioskTime": "Sáng: 07h00 - 11h30 | Chiều: 13h00 - 16h30",
   "fields": [
     "An toàn thực phẩm",
     "Thủ tục hành chính liên thông",
@@ -136,5 +136,5 @@
     "Tài chính - kinh tế ngành",
     "Ngân sách nhà nước (tthc nội bộ)"
   ],
-  "lastSync": "07:57:21 28/11/2026"
+  "lastSync": "08:04:04 24/12/2026"
 }
