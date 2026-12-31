@@ -1,6 +1,6 @@
 {
   "kioskProvince": "Tây Ninh",
-  "kioskLevel": "tinh_xa",
+  "kioskLevel": "xa",
   "kioskDefaultAgency": "UBND phường Tân An",
   "kioskName": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG PHƯỜNG TÂN AN - TỈNH TÂY NINH",
   "kioskAddress": "Số 468, đường Nguyễn Thông, Khu phố Bình Tâm, phường Tân An, tỉnh Tây Ninh",
@@ -255,5 +255,5 @@
     "Xúc tiến thương mại",
     "Y dược cổ truyền"
   ],
-  "lastSync": "09:08:40 31/12/2026"
+  "lastSync": "10:06:54 31/12/2026"
 }
